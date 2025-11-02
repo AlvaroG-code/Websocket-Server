@@ -1,0 +1,25 @@
+{
+    "name": "websockets",
+    "version": "1.0.0",
+    "description": "",
+    "main": "index.js",
+    "scripts": {
+        "dev": "tsnd --respawn --clear src/app.ts",
+        "build": "rimraf ./dist && tsc",
+        "start": "npm run build && node dist/app.js"
+    },
+    "keywords": [],
+    "type": "module",
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "@types/node": "^24.9.2",
+        "@types/ws": "^8.18.1",
+        "rimraf": "^6.1.0",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.9.3"
+    },
+    "dependencies": {
+        "ws": "^8.18.3"
+    }
+}
